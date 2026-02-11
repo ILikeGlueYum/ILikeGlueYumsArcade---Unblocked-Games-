@@ -1,10 +1,10 @@
 
 import React, { useState, useMemo } from 'react';
-import { Navbar } from './components/Navbar';
-import { GameCard } from './components/GameCard';
-import { GameView } from './components/GameView';
-import { GAMES_DATA } from './data/games';
-import { Game, GameCategory } from './types';
+import { Navbar } from './components/Navbar.tsx';
+import { GameCard } from './components/GameCard.tsx';
+import { GameView } from './components/GameView.tsx';
+import { GAMES_DATA } from './data/games.ts';
+import { Game, GameCategory } from './types.ts';
 
 const App: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');

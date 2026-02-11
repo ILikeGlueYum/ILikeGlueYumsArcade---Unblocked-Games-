@@ -1,5 +1,5 @@
 
-import { Game, GameCategory } from '../types';
+import { Game, GameCategory } from '../types.ts';
 
 export const GAMES_DATA: Game[] = [
   {
